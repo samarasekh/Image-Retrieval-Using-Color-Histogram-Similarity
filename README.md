@@ -42,7 +42,16 @@ pip install -r requirements.txt
 ## Dataset Setup
 
 Create a folder named `flowers` next to `dif2.py` and place your flower images inside it.
+Dataset
 
+This project uses the Flowers image dataset for image similarity retrieval.
+
+Download Dataset
+
+The dataset can be downloaded from Kaggle:
+
+🔗 Download Flowers Dataset:
+https://www.kaggle.com/datasets/alxmamaev/flowers-recognition
 Supported formats:
 
 - JPG
